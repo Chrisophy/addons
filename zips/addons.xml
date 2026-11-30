@@ -366,7 +366,7 @@ Keine Haftung, keine Garantie. Der gesamte Code und Inhalt ist das geistige Eige
     </assets>
   </extension>
 </addon>
-<addon id="script.ydkj.quiz" name = "[COLOR ff0088ff]Y[/COLOR][COLOR ff3399ff]o[/COLOR][COLOR ff66aaff]u[/COLOR] [COLOR ff88bbff]D[/COLOR][COLOR ffaaccff]o[/COLOR][COLOR ffbbddff]n[/COLOR][COLOR ffccddff]'[/COLOR][COLOR ffddeeff]t[/COLOR] [COLOR ffbbddff]K[/COLOR][COLOR ffaaeeff]n[/COLOR][COLOR ff88ddff]o[/COLOR][COLOR ff66ccff]w[/COLOR] [COLOR ff44bbff]J[/COLOR][COLOR ff22aaff]a[/COLOR][COLOR ff0099ff]c[/COLOR][COLOR ff0088ff]k[/COLOR] [COLOR ff0077ff]-[/COLOR] [COLOR ff0066ff]F[/COLOR][COLOR ff0055ff]a[/COLOR][COLOR ff0044ff]n[/COLOR] [COLOR ff0033ff]Q[/COLOR][COLOR ff0022ff]u[/COLOR][COLOR ff0011ff]i[/COLOR][COLOR ff0000ff]z[/COLOR]" version="2026.06.20" provider-name="zusatzmetall">
+<addon id="script.ydkj.quiz" name = "You dont know Jack - Fan Quiz" version="2026.06.20" provider-name="zusatzmetall">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
