@@ -18,6 +18,7 @@ jobs:
       - name: ZIP-Datei suchen und entpacken
         run: |
           for f in *.zip; do
+            case "$f" in plugin.*|script.*|service.*|repository.*|resource.*|skin.*|context.*|screensaver.*|weather.*|webinterface.*) continue;; esac
             if [ -f "$f" ]; then
               echo "Entpacke $f..."
               unzip -o "$f"
