@@ -18,6 +18,7 @@ def lese_zip(pfad):
         if not namen:
             return None
         text = z.read(namen[0]).decode('utf-8-sig')
+        text = re.sub(r'&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)', '&amp;', text)
         wurzel = ET.fromstring(text)
         ordner = namen[0].split('/')[0]
         beigaben = {}
@@ -65,7 +66,11 @@ def index_bauen():
                 beste = (m.group(1), dn)
         if not beste:
             continue
-        info = lese_zip(os.path.join(ordner, beste[1]))
+        try:
+            info = lese_zip(os.path.join(ordner, beste[1]))
+        except Exception as ex:
+            print('uebersprungen (addon.xml defekt):', beste[1], ex)
+            continue
         if not info:
             continue
         text = re.sub(r'^\s*<\?xml[^>]*\?>\s*', '', info[2]).strip()
