@@ -2,7 +2,7 @@
 
 ## Verwenden
 
-**In MovieScout:** Quellen & System, „Kodi-Repository durchsuchen …“, „Repositories verwalten“, diese Adresse eintragen:
+**In MovieScout.apk:** Quellen & System, „Kodi-Repository durchsuchen …“, „Repositories verwalten“, diese Adresse eintragen:
 
 ```
 https://github.com/Chrisophy/addons
