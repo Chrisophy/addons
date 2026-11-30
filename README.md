@@ -1,3 +1,5 @@
+[https://raw.githubusercontent.com/Chrisophy/addons/refs/heads/main/zips/repository.itspossible/fanart.jpg]
+
 # Kodi-Addons von IT('s) Possible
 
 ## Verwenden
