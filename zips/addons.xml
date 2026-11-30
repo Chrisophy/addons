@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.exploreorg" name="explore.org Live-Cams" version="2026.11.17" provider-name="zusatzmetall | IT(‘s) Possible">
+<addon id="plugin.video.bilddenews" name="Bild.de News" version="2026.10.03" provider-name="zusatzmetall, IT('s) Possible">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests"/>
+        <import addon="script.module.feedparser"/>
+        <import addon="script.module.beautifulsoup4"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>GPL-2.0-only</license>
+        <forum></forum>
+        <source></source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <screenshot>fanart.jpg</screenshot>
+        </assets>
+        <summary lang="de_DE">Aktuelle Nachrichten, Videos und BILD Live von Bild.de</summary>
+        <description lang="de_DE">Mit diesem Addon kannst du die neuesten Nachrichten, Schlagzeilen sowie die Video-Mediathek und den "BILD Live" Stream von Bild.de direkt in Kodi abrufen. Übersichtlich sortiert. IT('s) Possible Team</description>
+        <disclaimer lang="de_DE">Dieses Addon ist ein eigenständiges Community-Projekt und steht in keiner Verbindung mit der Axel Springer SE.</disclaimer>
+    </extension>
+</addon>
+<addon id="plugin.video.bubblebobble" name="Bubble Bobble" version="2026.10.23" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Bubble Bobble - Nachbau der Amiga-Version in Python</summary>
+    <summary lang="en_GB">Bubble Bobble - Python rebuild of the Amiga version</summary>
+    <description lang="de_DE">Nachbau des Amiga-Klassikers "Bubble Bobble" (Software Creations / Firebird 1987) für Kodi 21.3 und neuer. Alle 100 Level, Gegnerlisten, Luftströmungen, Grafiken und das Titelbild stammen aus der Amiga-Diskette; die Spielmechanik (Laufen, Springen, Blasen, Gegner einfangen, Früchte, EXTEND, Spezialblasen) ist in Python nachgebaut. Steuerung per Fernbedienung oder Tastatur.</description>
+    <description lang="en_GB">Rebuild of the Amiga classic "Bubble Bobble" (Software Creations / Firebird 1987) for Kodi 21.3 and newer. All 100 levels, enemy lists, air flows, graphics and the title picture come from the Amiga disk; the game mechanics (walking, jumping, bubbles, trapping enemies, fruit, EXTEND, special bubbles) are rebuilt in Python. Remote control or keyboard.</description>
+    <platform>all</platform>
+    <language>de</language>
+    <license>Fan project - game data and graphics (c) original authors, private use</license>
+    <news>Erste Version.</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.exploreorg" name="explore.org Live-Cams" version="2026.11.30" provider-name="zusatzmetall | IT(‘s) Possible">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -22,6 +69,285 @@
     </assets>
   </extension>
 </addon>
+<addon id="plugin.video.expressnews" name="Express.de News" version="2026.10.06" provider-name="zusatzmetall, IT('s) Possible">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests"/>
+        <import addon="script.module.beautifulsoup4"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>GPL-2.0-only</license>
+        <forum></forum>
+        <source></source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <screenshot>fanart.jpg</screenshot>
+        </assets>
+        <summary lang="de">Express.de – Nachrichten &amp; Videos</summary>
+        <description lang="de">Dein Kölner Nachrichtenportal für Kodi. Lese aktuelle Artikel aus allen Rubriken (1. FC Köln, Lokalnachrichten, Sport, Panorama u.v.m.) direkt im integrierten Textviewer und streame die neuesten Video-Beiträge werbefrei und in HD.</description>
+        <disclaimer lang="de">Dieses Add-on steht in keiner offiziellen Verbindung zu Express.de oder DuMont. Es nutzt öffentliche Webinhalte und APIs.</disclaimer>
+    </extension>
+</addon>
+<addon id="plugin.video.gezkino" name="[COLOR ff007fff][[/COLOR][COLOR ff3266ff]G[/COLOR][COLOR ff664cff]E[/COLOR][COLOR ff9933ff]Z[/COLOR][COLOR ffcc19ff]][/COLOR][COLOR ffff00ff] [/COLOR][COLOR ffdf00ff]K[/COLOR][COLOR ffbf00ff]i[/COLOR][COLOR ff9f00ff]N[/COLOR][COLOR ff7f00ff]O[/COLOR]" version="2026.10.19" provider-name="zusatzmetall, Kato14, mr-evil1, Kangool">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests"/>
+        <import addon="repository.kodi.expanded" version="1.0.0" optional="true"/>
+        <import addon="repository.kodinerds" optional="true"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="de">Filtert Spielfilme aus den öffentlich-rechtlichen Mediatheken (Mediathekview)</summary>
+        <description lang="de">Entdecke eine kuratierte Auswahl an Spielfilmen, sortiert nach Genres, Jahren oder Bewertungen und bietet eine übersichtliche, benutzerfreundliche Oberfläche für dein Media Center.</description>
+        <platform>all</platform>
+		<assets>
+			<icon>media/icon.png</icon>
+			<fanart>media/fanart.png</fanart>
+			<banner>media/fanart.png</banner>
+			<screenshot>media/fanart.png</screenshot>			
+		</assets>        
+    </extension>
+</addon>
+<addon id="plugin.video.gitplayger" name="GitPlayGer" version="2026.10.20" provider-name="zusatzmetall | IT('s) Possible">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.28.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <screenshot>fanart.jpg</screenshot>
+        </assets>
+        
+        <summary lang="de">GitPlayGer - Das ultimative IPTV-, EPG- &amp; Stalker-Portal Center</summary>
+        <description lang="de">GitPlayGer kombiniert automatisierte GitHub-Playlisten mit einer hocheffizienten Stalker-Portal &amp; MAC-Hunter Engine, um dir das ultimative IPTV-Erlebnis in Kodi zu bieten. 
+
+Highlights des Projekts:
+• Autonomer Stalker-Portal &amp; MAC-Hunter mit Turbo-Multi-Threading &amp; Session-Pooling
+• 6+ Monate MAC-Tresor: Automatische Speicherung und Verwaltung der besten Elite-Accounts (ab 6 Monaten Restlaufzeit)
+• Multi-Fallback Cloudflare &amp; Google DoH Resolver (umgeht DNS- und Netzwerksperren)
+• Intelligentes Caching &amp; Header-Randomisierung zur MAG-Gerätesimulation
+• Automatische GitHub-Suche nach aktuellen IPTV-Playlisten (.m3u)
+• Eigene M3U-Playlisten direkt einbinden und verwalten
+• Umfassende Länder- und präzise Qualitätsfilter (UHD/4K, FHD, HD, SD)
+• Konfigurierbare Blacklist &amp; automatisches Logo-Fallback
+• EPG-Integration (Online-URLs &amp; lokale XML/XMLTV-Dateien)
+• Integrierte Favoritenverwaltung, Themen-Ordner &amp; Stream-Verfügbarkeitstests</description>
+
+        <summary lang="en">GitPlayGer - Ultimate IPTV, EPG &amp; Stalker Portal Center</summary>
+        <description lang="en">GitPlayGer combines automated GitHub playlists with a high-performance Stalker Portal &amp; MAC Hunter engine for the ultimate IPTV experience in Kodi.
+
+Key Features:
+• Autonomous Stalker Portal &amp; MAC Hunter with Turbo Multi-Threading &amp; Session Pooling
+• 6+ Months MAC Vault: Automated storage and management of elite accounts (6+ months remaining)
+• Multi-Fallback Cloudflare &amp; Google DoH Resolver (bypasses DNS and network blocks)
+• Intelligent caching &amp; header randomization for MAG device simulation
+• Automated GitHub M3U discovery and custom playlist support
+• Advanced country &amp; quality filters (UHD/4K, FHD, HD, SD)
+• Configurable blacklist &amp; automatic logo fallback
+• Robust EPG integration &amp; stream availability testing</description>
+        <news lang="de">
+|   IT('s) Possible   |
+| © zusatzmetall  |
+        </news>        
+        <disclaimer lang="de">Der Autor übernimmt keine Verantwortung für die Verfügbarkeit oder die Inhalte externer Streams. Die Nutzung erfolgt auf eigene Verantwortung.</disclaimer>
+        <disclaimer lang="en">The author assumes no responsibility for the availability or content of external streams. Use at your own risk.</disclaimer>
+        
+        <language>de</language>
+        <license>MIT</license>
+        <source>zusatzmetall | IT('s) Possible</source>
+    </extension>
+</addon>
+<addon id="plugin.video.gluecksrad" name="Glücksrad" version="2026.10.22" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Glücksrad - das Worträtselspiel (Port der Amiga-Version)</summary>
+    <summary lang="en_GB">Wheel of Fortune style word puzzle game (port of the Amiga version)</summary>
+    <description lang="de_DE">Fast 1:1 Port des Amiga-Klassikers "Glücksrad" (GameTek 1987/1991) für Kodi 21.3 und neuer: 509 Worträtsel in 10 Kategorien, Rad mit Bankrott, Aussetzen und Extradreh, Vokale kaufen, 3 Runden plus Bonusrunde, 1 bis 3 Spieler und Computer-Mitspieler, Bestenliste. Grafiken, Rätsel und Sounds stammen aus dem Original.</description>
+    <description lang="en_GB">Close port of the Amiga classic "Glücksrad" (German Wheel of Fortune, GameTek 1987/1991) for Kodi 21.3 and newer: 509 puzzles in 10 categories, wheel with bankrupt, lose-a-turn and extra spin, buy vowels, 3 rounds plus bonus round, 1 to 3 players with computer opponents, high scores.</description>
+    <platform>all</platform>
+    <language>de</language>
+    <license>Fan project - game data and graphics (c) original authors, private use</license>
+    <news>Erste Version: Port der Amiga-Diskette nach Kodi.</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+      <screenshot>fanart.jpg</screenshot>      
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.kodidesktop" version="2026.11.14" name="Kodi Desktop" provider-name="zusatzmetall | IT('s) Possible">
+ <requires>
+ <import addon="xbmc.python" version="3.0.1"/>
+ </requires>
+ <extension point="xbmc.python.pluginsource" library="addon.py"><provides>video</provides></extension>
+ <extension point="xbmc.service" library="service.py"/>
+ <extension point="xbmc.addon.metadata">
+ <summary lang="de_DE">Kodi Desktop</summary>
+ <description lang="de_DE">Es handelt sich um einen modernen, leeren Desktop, den ihr komplett selbst gestalten könnt. Ihr entscheidet, welche Kodi-Add-ons, Skripte oder Shortcuts als Symbole mit ihren Original-Icons dort landen. Mit integrierter Taskleiste, Startmenü und optionalem Autostart.</description>
+ <license>GPL-2.0-or-later</license>
+ <platform>all</platform>
+ <assets>
+ <icon>icon.png</icon>
+ <fanart>fanart.jpg</fanart>
+ </assets>
+ </extension>
+</addon>
+<addon id="plugin.video.netzkino" name="Netzkino" version="2026.11.30" provider-name="zusatzmetall">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="de">Netzkino (Mod)</summary>
+        <description lang="de">Spielfilme und Serien kostenlos und legal über Netzkino streamen.
+[CR]IT('s) Possible
+[CR]Scraper by mr-evil1
+[CR]Mod by zusatzmetall</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.video.plexfree" name="Plex Free" version="2026.10.01-4" provider-name="zusatzmetall, mr-evil1, IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests" version="2.22.0"/>
+    <import addon="inputstream.adaptive" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Kostenlose Filme &amp; Serien von Plex Free</summary>
+    <description lang="de_DE">Stöbere im offiziellen, kostenlosen On-Demand-Angebot und Live TV von Plex ohne Registrierung.</description>
+    <disclaimer lang="de_DE">Dieses Addon greift auf öffentlich verfügbare APIs zu.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.samsungtvplus.pure" name="Samsung TV Plus Pure" version="2026.10.06" provider-name="zusatzmetall">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.28.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <summary lang="de">Samsung TV Plus Live + VOD ohne Bloatware</summary>
+		<assets>
+            <icon>icon.png</icon>
+            <fanart>icon.png</fanart>
+			<banner>icon.png</banner>
+			<screenshot>icon.png</screenshot>
+        </assets>        
+    </extension>
+</addon>
+<addon id="plugin.video.telegramscraper" name="Telegram Scraper" version="2026.10.11" provider-name="Team IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.pycryptodome" version="3.0.0" optional="true" />
+    <import addon="repository.kodi.media" version="1.0.0" optional="true"/>
+  </requires>
+  <reuselanguageinvoker>true</reuselanguageinvoker>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="startup"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de">Telegram-Kanäle, Gruppen und Chats komfortabel in Kodi durchstöbern und Medien verwalten</summary>
+    <description lang="de">Ein mächtiges Kodi-Addon auf Basis von Telethon zur Anzeige, Wiedergabe und Verwaltung von Telegram-Inhalten. 
+
+• Komfortable Anmeldung mit Telegram API-Zugangsdaten und 2FA-Unterstützung
+• Anzeige von Sendern, Autoren, Foren-Themen (Topics) und signierten Beiträgen direkt in der Übersicht
+• Direktes Senden von Textnachrichten in Chats und spezifische Themen
+• Direktes Abspielen von Telegram-Videos und Bild-Vollansicht
+• Integrierter Download-Manager für Medien und Archive (.zip, .rar, .7z) mit Fortschrittsanzeige
+• Verwaltung des Download-Ordners direkt in Kodi (Wiedergabe, Ansicht, Textbetrachtung und Löschen)
+• Direkte Installation von Addons aus dem Download-Ordner als .zip-Paket
+• Erweiterte Filter-Funktionen (z.B. reiner Archiv-Filter) und flüssige Paginierung
+• Automatische Filterung von Emojis und Störzeichen für saubere Lesbarkeit
+• Verwaltung von eigenen Kanälen, Chats, Freunden, dauerhaften Favoriten und Kontextmenüs.
+
+RECHTLICHE HINWEISE / LEGAL NOTICE:
+Keine Haftung, keine Garantie. Der gesamte Code und Inhalt ist das geistige Eigentum der Autoren (zusatzmetall, stonetester, mr-evil1, kato14, eragon, kangool). | Team IT('s) Possible) |. Jegliche Modifikation, Veränderung oder unautorisierte Weiterverbreitung des Codes ist strengstens untersagt.</description>
+    <platform>all</platform>
+    <license>Proprietary / All Rights Reserved</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+      <screenshot>icon.png</screenshot>
+      <screenshot>fanart.jpg</screenshot>      
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.tube8porn"
+       name="Tube8Porn"
+       version="2026.10.01-3"
+       provider-name="zusatzmetall, IT('s) Possible">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <summary lang="de">Ein leichtgewichtigenes und modernes Streaming-Addon für das Tube8-Portal.</summary>
+        <description lang="de">Ermöglicht den direkten Zugriff auf die neuesten Videos sowie sämtliche Kategorien und Genres. Enthält einen integrierten Längen-Filter (ab x Minuten) sowie eine intelligente Bereinigung, die Werbe- und Dummy-Einträge automatisch herausfiltert, um saubere und stabile Videolisten bereitzustellen.</description>
+        <assets>
+          <icon>icon.png</icon>
+          <fanart>icon.png</fanart>
+        </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.tvhunter" name='TV Hunter' version="2026.11.14" provider-name="zusatzmetall | IT('s) Possible">
+    <requires>
+		<import addon="xbmc.python" version="3.0.0"/>
+		<import addon="script.module.requests"/>
+	</requires>
+	<extension point="xbmc.python.pluginsource" library="addon.py">
+		<provides>video</provides>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<summary lang="de">Schlanker Stalker IPTV-Player mit integriertem automatischen MAC-Scan.</summary>
+		<description lang="de">Ein optimierter Single-Portal IPTV-Client für Stalker-Portale (MAG/Stb). Das Addon bietet volle Unterstützung für Live-TV, VOD und Serien. Das Highlight: Läuft eine MAC-Adresse ab oder ist ungültig, startet das Addon im Hintergrund einen automatischen Scan, um ohne Unterbrechung eine funktionierende Verbindung herzustellen. Inklusive optionaler Hardware-Serial-Validierung.</description>
+		<assets>
+            <icon>icon.png</icon>
+            <fanart>icon.png</fanart>
+			<banner>icon.png</banner>
+			<screenshot>icon.png</screenshot>
+        </assets>
+	</extension>
+</addon>
 <addon id="repository.itspossible" name="IT('s) Possible Addons" version="2026.11.30.1" provider-name="zusatzmetall | IT('s) Possible">
   <extension point="xbmc.addon.repository" name="IT('s) Possible Addons">
     <dir>
@@ -39,5 +365,54 @@
       <fanart>fanart.jpg</fanart>
     </assets>
   </extension>
+</addon>
+<addon id="script.ydkj.quiz" name = "[COLOR ff0088ff]Y[/COLOR][COLOR ff3399ff]o[/COLOR][COLOR ff66aaff]u[/COLOR] [COLOR ff88bbff]D[/COLOR][COLOR ffaaccff]o[/COLOR][COLOR ffbbddff]n[/COLOR][COLOR ffccddff]'[/COLOR][COLOR ffddeeff]t[/COLOR] [COLOR ffbbddff]K[/COLOR][COLOR ffaaeeff]n[/COLOR][COLOR ff88ddff]o[/COLOR][COLOR ff66ccff]w[/COLOR] [COLOR ff44bbff]J[/COLOR][COLOR ff22aaff]a[/COLOR][COLOR ff0099ff]c[/COLOR][COLOR ff0088ff]k[/COLOR] [COLOR ff0077ff]-[/COLOR] [COLOR ff0066ff]F[/COLOR][COLOR ff0055ff]a[/COLOR][COLOR ff0044ff]n[/COLOR] [COLOR ff0033ff]Q[/COLOR][COLOR ff0022ff]u[/COLOR][COLOR ff0011ff]i[/COLOR][COLOR ff0000ff]z[/COLOR]" version="2026.06.20" provider-name="zusatzmetall">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>GPL-2.0-only</license>
+        <summary lang="de">Das ultimative, sarkastische Quiz-Event für bis zu 3 Spieler!</summary>
+        <description lang="de">Willkommen beim Fan-Quiz! Teste dein Allgemeinwissen in knallharten Runden, aber Vorsicht: Unser virtueller Moderator ist absolut gnadenlos. Mit dem speziellen „Nagel-Feature“ kannst du deine Mitspieler gezielt in die Falle locken und sie zu einer Antwort zwingen – doch pass auf, dass der Schuss nicht nach hinten losgeht! Wer zu feige ist oder falsch liegt, wird nicht nur mit Punktabzug bestraft, sondern muss sich auch noch einen der vielen beißend sarkastischen Kommentare anhören. Bist du bereit, dich verbal zerlegen zu lassen, oder knackst du den Highscore?</description>
+        <assets>
+            <icon>resources/media/icon.png</icon>
+            <fanart>resources/media/fanart.png</fanart>
+			<banner>resources/media/fanart.png</banner>
+			<clearlogo>resources/media/icon.png</clearlogo>
+			<screenshot>resources/media/fanart.png</screenshot>          
+        </assets>
+    </extension>
+</addon>
+<addon id="service.htmlremote" name="Kodi Web Remote" version="2026.10.22" provider-name="zusatzmetall | IT('s) Possible">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <summary lang="de">Moderne Kodi Web-Fernbedienung mit Sprachsteuerung, Medien-Cast &amp; Dateimanager</summary>
+        <description lang="de">Eine hochmoderne, lokale Web-Fernbedienung für Kodi im Glossy-Design. Läuft absolut datenschutzfreundlich und sicher im eigenen Heimnetzwerk. 
+
+Features:
+- D-Pad mit Turbo-Scroll-Funktion &amp; Schnellzugriffen
+- Sprachsteuerung &amp; Texteingabe (z.B. Add-ons öffnen, Filme/Serien/Personen suchen, Favoriten aufrufen)
+- Medien-Streaming direkt vom Browser (Musik &amp; Video) inklusive lokalem Download-Verzeichnis &amp; integriertem Dateimanager
+- Direkte ZIP-Add-on-Installation vom Handy
+- Vielfältige Themes (Dark Cyber, Silver Metallic, Classic Black/White, Emerald, Sunset, Midnight Gold, Crimson und Zufalls-RGB)</description>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <screenshot>fanart.jpg</screenshot>
+        </assets>
+        <news lang="de">Vollständig lokal &amp; datenschutzsicher im Heimnetzwerk
+        </news>        
+        <language>de</language>
+        <license>MIT</license>
+        <source>zusatzmetall | IT('s) Possible</source>
+    </extension>
 </addon>
 </addons>
