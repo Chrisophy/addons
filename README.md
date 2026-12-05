@@ -1,6 +1,6 @@
-![IT('s) Possible](zips/repository.itspossible/fanart.jpg)
+![IT('s) Possible](zips/repository.chrisophy/fanart.jpg)
 
-# Kodi-Addons von IT('s) Possible
+# Chrisophy Files von Team IT('s) Possible
 
 ## Verwenden
 
