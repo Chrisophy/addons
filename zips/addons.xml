@@ -369,6 +369,24 @@ Keine Haftung, keine Garantie. Der gesamte Code und Inhalt ist das geistige Eige
         </assets>
 	</extension>
 </addon>
+<addon id="repository.itspossible" name="Chrisophy Files" version="2026.12.05" provider-name="zusatzmetall | IT(`s) Possible">
+  <extension point="xbmc.addon.repository" name="Chrisophy Files">
+    <dir>
+      <info compressed="false">https://raw.githubusercontent.com/Chrisophy/addons/main/zips/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/Chrisophy/addons/main/zips/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/Chrisophy/addons/main/zips/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Chrisophy Files</summary>
+    <description lang="de_DE">Sammlung einiger Addons</description>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
 <addon id="repository.kodi.media" name="Kodi Media Repository" version="1.0.0" provider-name="mr-evil1">
     <extension point="xbmc.addon.repository">
         <dir>
