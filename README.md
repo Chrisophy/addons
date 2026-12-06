@@ -1,6 +1,6 @@
 ![IT('s) Possible](zips/repository.chrisophy/fanart.jpg)
 
-# Chrisophy Files von Team IT('s) Possible
+# Chrisophy Files in Zusammenarbeit mit Team IT('s) Possible
 
 ## Verwenden
 
