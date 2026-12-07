@@ -12,4 +12,4 @@ https://github.com/Chrisophy/addons
 
 ## Hinweis
 
-Die Addons hosten keine Inhalte. Nutzung auf eigene Verantwortung.
+Nutzung auf eigene Verantwortung.
