@@ -1,5 +1,45 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
+<addon id="plugin.program.grossewette" name="Die große Wette" version="2026.12.07-3" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Die Show mit den verrückten Wetten, per Fernbedienung und Touch</summary>
+    <description lang="de_DE">Eine eigene Spielshow mit 13 verrückten Mini-Wetten, von denen pro Show acht zufällig drankommen: Enten-Jonglage, Brezel-Turm, Blind einparken, Hubschrauber-Slalom, Stiefel-Weitwurf, Enten-Schätzwette, Blitz-Reaktion, Rechen-Wette, Quiz-Wette, Eimer-Balance, Enten-Hütchenspiel, Sekunden-Gefühl und Enten-Schießbude. Setze Münzen ein und werde Wettkönig der Herzen. Alle Figuren und Grafiken sind frei erfunden.</description>
+    <disclaimer lang="de_DE">Eigenes Spiel, nicht verbunden mit einer Fernsehsendung oder realen Personen.</disclaimer>
+    <language>de</language>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.program.spielhalle" name="Retro-Spielhalle" version="2026.12.07-2" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Drei Klassiker für die Fernbedienung: Sternen-Abwehr, Ziegel-Kracher, Naschblöcke</summary>
+    <description lang="de_DE">Eigene Spielhalle für Kodi, steuerbar per Fernbedienung und Touchscreen. Sternen-Abwehr (Aliens abschießen), Ziegel-Kracher (Ball und Schläger) und Naschblöcke (fallende Blöcke stapeln) mit Bestwerten, steigenden Stufen und Soundeffekten. Alle Figuren und Grafiken sind frei erfunden.</description>
+    <disclaimer lang="de_DE">Eigene Spiele im Stil klassischer Arcade-Prinzipien, nicht verbunden mit den Originalen oder deren Rechteinhabern.</disclaimer>
+    <language>de</language>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
 <addon id="plugin.video.bilddenews" name="Bild.de News" version="2026.10.03" provider-name="zusatzmetall, IT('s) Possible">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
@@ -45,6 +85,30 @@
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
     </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.excalibur" name="Excalibur" version="2026.12.07-2" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="de_DE">Excalibur - Side-Scrolling-Shooter mit Fernbedienung</summary>
+    <description lang="de_DE">Excalibur ist ein Weltraum-Shooter im Stil des Amiga-Klassikers von 1988. Steuerung komplett mit der Fernbedienung, Level mit Endgegnern, Extrawaffen, Smartbomben und Bestenliste. Optional startet das Addon auch das echte Original aus deiner ADF-Datei im Kodi-Amiga-Emulator.</description>
+    <summary lang="en_GB">Excalibur - side-scrolling shooter with remote control</summary>
+    <description lang="en_GB">Space shooter in the style of the 1988 Amiga classic, fully playable with a remote. Optionally launches the original from your ADF file in the Kodi Amiga emulator.</description>
+    <language>de</language>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+    <news>2026.12.07-2: Systemtöne werden während des Spiels automatisch aktiviert
+2026.12.07-1: Soundeffekte als 16-Bit-WAV
+2026.12.07: Erste Version</news>
   </extension>
 </addon>
 <addon id="plugin.video.exploreorg" name="explore.org Live-Cams" version="2026.11.30" provider-name="zusatzmetall | IT(‘s) Possible">
