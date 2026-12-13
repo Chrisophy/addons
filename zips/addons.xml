@@ -258,7 +258,7 @@ Key Features:
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.kodidesktop" version="2026.11.14" name="Kodi Desktop" provider-name="zusatzmetall | IT('s) Possible">
+<addon id="plugin.video.kodidesktop" version="2026.12.13" name="Kodi Desktop" provider-name="zusatzmetall | IT('s) Possible">
  <requires>
  <import addon="xbmc.python" version="3.0.1"/>
  </requires>
@@ -266,7 +266,7 @@ Key Features:
  <extension point="xbmc.service" library="service.py"/>
  <extension point="xbmc.addon.metadata">
  <summary lang="de_DE">Kodi Desktop</summary>
- <description lang="de_DE">Es handelt sich um einen modernen, leeren Desktop, den ihr komplett selbst gestalten könnt. Ihr entscheidet, welche Kodi-Add-ons, Skripte oder Shortcuts als Symbole mit ihren Original-Icons dort landen. Mit integrierter Taskleiste, Startmenü und optionalem Autostart.</description>
+ <description lang="de_DE">Es handelt sich um einen modernen, leeren Desktop, den ihr komplett selbst gestalten könnt. Ihr entscheidet, welche Kodi-Add-ons, Skripte oder Shortcuts als Symbole mit ihren Original-Icons dort landen. Mit integrierter Taskleiste, Startmenü, acht Designs zum Umschalten und optionalem Autostart. Kostenlos! Schaut gerne vorbei für das Original https://Chrisophy.github.io</description>
  <license>GPL-2.0-or-later</license>
  <platform>all</platform>
  <assets>
