@@ -263,7 +263,7 @@ Key Features:
  <import addon="xbmc.python" version="3.0.1"/>
  </requires>
  <extension point="xbmc.python.pluginsource" library="addon.py"><provides>video</provides></extension>
- <extension point="xbmc.service" library="service.py"/>
+ <extension point="xbmc.service" library="service.py" start="startup"/>
  <extension point="xbmc.addon.metadata">
  <summary lang="de_DE">Kodi Desktop</summary>
  <description lang="de_DE">Es handelt sich um einen modernen, leeren Desktop, den ihr komplett selbst gestalten könnt. Ihr entscheidet, welche Kodi-Add-ons, Skripte oder Shortcuts als Symbole mit ihren Original-Icons dort landen. Mit Ordnern, integrierter Taskleiste, Startmenü, 14 Designs zum Umschalten (davon 5 nach Skins von mr-evil1 und das IT('s) Possible Startmenü) und optionalem Autostart.</description>
